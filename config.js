@@ -173,6 +173,25 @@ const EXAMS = [
       "The proctor will handle your questions. Raise your hand, say “Excuse me, ma’am/sir”.",
       "No borrowing of calculators allowed. Use your own scientific calculator."
     ]
+  },
+  {
+    id: "mmw-modules-4-6",
+    subject: "mmw",
+    title: "Math in the Modern World — Modules IV–VI Examination",
+    topic: "Module IV: Statistical Tools · Module V: Mathematics of Graphs · Module VI: Apportionment and Voting",
+    info: "40 items · 40 points · 60 minutes · Sets A–B",
+    bank: "exams/mmw-modules-4-6.enc.js",
+    minutes: 60,
+    shuffle: true,
+    points: { "Linear Regression": 1, "Correlation": 1, "Introduction to Graphs": 1, "Hamiltonian & Weighted Graphs": 1, "Apportionment": 1, "Voting": 1 },
+    rules: [
+      "Read each item carefully and tap the letter of the best answer. Only one answer is correct.",
+      "No alteration of answers allowed. Once submitted, answers can no longer be changed.",
+      "Cheating/coaching deemed by the proctor will forfeit your entry for the examination.",
+      "Keep the exam page open. Do not refresh, close, or switch to other apps or browser tabs.",
+      "The proctor will handle your questions. Raise your hand, say “Excuse me, ma’am/sir”.",
+      "No borrowing of calculators allowed. Use your own scientific calculator."
+    ]
   }
 ];
 
@@ -193,6 +212,7 @@ const CODE_MINUTES = 90;
 
 // Version history shown at the bottom of the home page (newest first)
 const VERSIONS = [
+  { v: "4.1", date: "2026-12-04", notes: ["Math in the Modern World — Modules IV–VI Examination (Statistics, Graphs, Apportionment & Voting; 40 items, Sets A–B, with figures)."] },
   { v: "4.0", date: "2026-11-18", notes: ["Math in the Modern World — BSME Final Examination (Modules VIII–X, 40 items, Sets A–D)."] },
   { v: "3.9", date: "2026-11-12", notes: ["Math in the Modern World — Final Examination: reopen support added (not in use)."] },
   { v: "3.8", date: "2026-11-12", notes: ["Math in the Modern World — Final Examination: score shown as a percentage."] },
